@@ -3,9 +3,14 @@
   "displayName": "Quite Reader",
   "description": "",
   "publisher": "sola-xx",
-  "version": "0.0.1",
+  "icon": "assets/read.png",
+  "version": "0.0.2",
   "engines": {
     "vscode": "^1.112.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xuxiao1797/quite-reader.git"
   },
   "activationEvents": [
     "*"
