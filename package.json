@@ -1,0 +1,102 @@
+{
+  "name": "quite-reader",
+  "displayName": "Quite Reader",
+  "description": "",
+  "publisher": "sola-xx",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.112.0"
+  },
+  "activationEvents": [
+    "*"
+  ],
+  "categories": [
+    "Other"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "quiteReader",
+          "title": "Quiet Reader",
+          "icon": "resources/reader.svg"
+        }
+      ]
+    },
+    "views": {
+      "quiteReader": [
+        {
+          "id": "quiteReader.reader",
+          "name": "阅读",
+          "type": "webview"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "quite-reader.openPanel",
+        "title": "Quite Reader: Open Reader (Sidebar)"
+      },
+      {
+        "command": "quite-reader.importBooks",
+        "title": "Quite Reader: Import TXT Books"
+      },
+      {
+        "command": "quite-reader.listBooks",
+        "title": "Quite Reader: List Books"
+      },
+      {
+        "command": "quite-reader.selectBook",
+        "title": "Quite Reader: Select Current Book"
+      },
+      {
+        "command": "quite-reader.deleteBook",
+        "title": "Quite Reader: Delete Book"
+      },
+      {
+        "command": "quite-reader.setFontSize",
+        "title": "Quite Reader: Set Font Size"
+      },
+      {
+        "command": "quite-reader.prevPage",
+        "title": "Quite Reader: Previous Page"
+      },
+      {
+        "command": "quite-reader.nextPage",
+        "title": "Quite Reader: Next Page"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "quite-reader.prevPage",
+        "key": "ctrl+alt+,",
+        "mac": "ctrl+alt+,"
+      },
+      {
+        "command": "quite-reader.nextPage",
+        "key": "ctrl+alt+.",
+        "mac": "ctrl+alt+."
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.110.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "20.x",
+    "@typescript-eslint/eslint-plugin": "^8.31.1",
+    "@typescript-eslint/parser": "^8.31.1",
+    "eslint": "^9.25.1",
+    "typescript": "^5.8.3",
+    "@vscode/test-cli": "^0.0.10",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
