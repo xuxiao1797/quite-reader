@@ -1,4 +1,4 @@
-# Quite Reader
+# Quiet Reader
 
 在 VS Code 侧边栏里“伪装看日志、实则看小说”的阅读扩展。
 
@@ -23,16 +23,16 @@
 
 也可以通过命令面板执行：
 
-- `Quite Reader: Open Reader (Sidebar)`
+- `Quiet Reader: Open Reader (Sidebar)`
 
 ### 导入与管理书籍
 
 命令面板可用命令：
 
-- `Quite Reader: Import TXT Books`
-- `Quite Reader: List Books`
-- `Quite Reader: Select Current Book`
-- `Quite Reader: Delete Book`
+- `Quiet Reader: Import TXT Books`
+- `Quiet Reader: List Books`
+- `Quiet Reader: Select Current Book`
+- `Quiet Reader: Delete Book`
 
 ### 翻页快捷键
 
